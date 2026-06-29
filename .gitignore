@@ -1,0 +1,12 @@
+# Ham veri seti çok büyük (1.65 GB) — repoya konmaz, README'deki bağlantıdan indirilir
+data/hourly_transportation_202406.csv
+data/*.csv
+!data/processed/*.csv
+
+# Python ve Jupyter Notebook çalışma dosyaları (kod çalıştığında otomatik oluşur)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Yerel Claude asistan ayarları
+.claude/
